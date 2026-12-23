@@ -20,15 +20,13 @@ Pratham Tech is an independent technology initiative building software, explorin
 
 > **“What if we just built it ourselves?”**
 
-We work across software, AI, operating-system concepts, and developer tools. The goal is simple: make interesting ideas real, one commit at a time.
+We work across software, operating-system concepts, and developer tools. The goal is simple: make interesting ideas real, one commit at a time.
 
 ## ⚡ The lab
 
 | Project | What is it? | Status |
 |---|---|---|
 | [Dynamic Air](https://github.com/Pratham-Tech404/Dynamic-Air) | A free, open-source macOS utility bringing an expanding top-screen interface to MacBooks. | 🛠️ In development |
-| [AI-Protocol](https://github.com/Pratham-Tech404/AI-Protocol) | A structured collaboration workspace for Gemini, Claude, and ChatGPT. Human approval stays in charge. | 🧪 Experiment |
-| [FiOS-phone](https://github.com/Pratham-Tech404/FiOS-phone) | Exploring a phone OS concept and its software ecosystem. | 🧪 Experiment |
 | [MacWin](https://github.com/Pratham-Tech404/MacWin) | Exploring ideas across macOS and Windows workflows. | 🧪 Experiment |
 
 ## 🧠 How we think
@@ -53,10 +51,9 @@ Innovation    : At its peak
 
 ## 🛰️ Find your way around
 
-- 🧩 [All repositories](https://github.com/Pratham-Tech404?tab=repositories)
+- 🧩 [All public repositories](https://github.com/Pratham-Tech404?tab=repositories)
 - 🚀 [Dynamic Air](https://github.com/Pratham-Tech404/Dynamic-Air)
-- 🤖 [AI-Protocol](https://github.com/Pratham-Tech404/AI-Protocol)
-- 📱 [FiOS-phone](https://github.com/Pratham-Tech404/FiOS-phone)
+- 🖥️ [MacWin](https://github.com/Pratham-Tech404/MacWin)
 
 ---
 
