@@ -62,6 +62,6 @@ Innovation    : At its peak
 **PRATHAM TECH**  
 *Innovation at its Peak.*
 
-<sub>Built with curiosity, code, and an unreasonable number of commits. Ø</sub>
+<sub>Built with an unreasonable number of commits. Ø</sub>
 
 </div>
