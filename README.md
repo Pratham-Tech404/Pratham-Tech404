@@ -26,8 +26,24 @@ We work across software, operating-system concepts, and developer tools. The goa
 
 | Project | What is it? | Status |
 |---|---|---|
+| **Techy Windows** | A unified Windows desktop experience combining a redesigned desktop interface and taskbar with an integrated, modern file-management experience. Built to make Windows feel more cohesive, polished, and personal. | 💡 Planning |
 | [Dynamic Air](https://github.com/Pratham-Tech404/Dynamic-Air) | A free, open-source macOS utility bringing an expanding top-screen interface to MacBooks. | 🛠️ In development |
 | [MacWin](https://github.com/Pratham-Tech404/MacWin) | Exploring ideas across macOS and Windows workflows. | 🧪 Experiment |
+
+## 🪟 Techy Windows
+
+**Techy Windows** is a Pratham Tech product concept focused on reimagining the everyday Windows desktop.
+
+The idea is to bring the desktop shell and file-management experience together under one consistent design language.
+
+- **A redesigned desktop experience:** A custom taskbar and desktop interface.
+- **Integrated file management:** A unified place to browse, organise, and work with files.
+- **Consistent design:** Shared visual language, settings, and interaction patterns across the experience.
+- **Built for Windows:** An enhanced experience on top of Microsoft Windows, not a replacement operating system.
+
+The goal: make the desktop feel like one thoughtfully designed product instead of a collection of disconnected utilities.
+
+<sub>Techy Windows is currently in the planning stage. Features and implementation details may evolve.</sub>
 
 ## 🧠 How we think
 
